@@ -1,12 +1,12 @@
 PODS:
-  - IMMediaKit/Editing (0.1.2):
+  - IMMediaKit/Editing (0.1.5):
     - ZLImageEditor (= 3.0.0)
   - ZLImageEditor (3.0.0):
     - ZLImageEditor/Core (= 3.0.0)
   - ZLImageEditor/Core (3.0.0)
 
 DEPENDENCIES:
-  - IMMediaKit/Editing (from `https://github.com/INMO-X/IMMediaKit.git`, tag `0.1.2`)
+  - IMMediaKit/Editing (from `https://github.com/INMO-X/IMMediaKit.git`, tag `0.1.5`)
 
 SPEC REPOS:
   trunk:
@@ -15,17 +15,17 @@ SPEC REPOS:
 EXTERNAL SOURCES:
   IMMediaKit:
     :git: https://github.com/INMO-X/IMMediaKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
 
 CHECKOUT OPTIONS:
   IMMediaKit:
     :git: https://github.com/INMO-X/IMMediaKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
 
 SPEC CHECKSUMS:
-  IMMediaKit: 8f26de635dd7eef0362963a527e79b1146e2eb6f
+  IMMediaKit: 1e97690b65793bd5f87f58289d538e88f4a1a6c4
   ZLImageEditor: 32582c98e0ab025cc8bcc61867f03f6470170bc0
 
-PODFILE CHECKSUM: 3b64949d63e7700e248f8d449edc3cac462ae454
+PODFILE CHECKSUM: 34b8d3467269d0a5248ee8a1b2cc74d42a849829
 
 COCOAPODS: 1.17.0
