@@ -10101,1939 +10101,1939 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1704,
       "length": 20,
       "value": "\"c100_filter_normal\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1733,
       "length": 8,
       "value": "\"原图\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1780,
       "length": 19,
       "value": "\"c100_filter_vivid\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1809,
       "length": 8,
       "value": "\"鲜艳\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1858,
       "length": 19,
       "value": "\"c100_filter_fresh\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1887,
       "length": 8,
       "value": "\"清新\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1936,
       "length": 18,
       "value": "\"c100_filter_warm\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 1965,
       "length": 8,
       "value": "\"暖阳\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2013,
       "length": 18,
       "value": "\"c100_filter_cool\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2042,
       "length": 8,
       "value": "\"冷调\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2090,
       "length": 19,
       "value": "\"c100_filter_japan\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2119,
       "length": 8,
       "value": "\"日系\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2168,
       "length": 18,
       "value": "\"c100_filter_film\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2197,
       "length": 8,
       "value": "\"胶片\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2245,
       "length": 21,
       "value": "\"c100_filter_vintage\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2274,
       "length": 8,
       "value": "\"复古\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2325,
       "length": 18,
       "value": "\"c100_filter_blue\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2354,
       "length": 8,
       "value": "\"蓝调\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2402,
       "length": 18,
       "value": "\"c100_filter_mono\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2431,
       "length": 8,
       "value": "\"黑白\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2479,
       "length": 19,
       "value": "\"c100_filter_sepia\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2508,
       "length": 8,
       "value": "\"棕褐\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2557,
       "length": 23,
       "value": "\"c100_filter_clarendon\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2586,
       "length": 14,
       "value": "\"克拉伦登\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2641,
       "length": 23,
       "value": "\"c100_filter_nashville\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2670,
       "length": 14,
       "value": "\"纳什维尔\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2725,
       "length": 18,
       "value": "\"c100_filter_1977\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 2754,
       "length": 14,
       "value": "\"一九七七\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "BooleanLiteral",
       "offset": 2907,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 3724,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 3749,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 3772,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5567,
       "length": 4,
       "value": "1.25"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5585,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5600,
       "length": 4,
       "value": "1.10"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5750,
       "length": 4,
       "value": "1.12"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5768,
       "length": 4,
       "value": "0.06"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5784,
       "length": 4,
       "value": "1.02"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5819,
       "length": 4,
       "value": "0.99"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5828,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5836,
       "length": 4,
       "value": "1.03"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5985,
       "length": 4,
       "value": "1.07"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 5994,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6002,
       "length": 4,
       "value": "0.92"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6052,
       "length": 4,
       "value": "1.08"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6070,
       "length": 4,
       "value": "0.03"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6086,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6228,
       "length": 4,
       "value": "0.93"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6237,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6245,
       "length": 4,
       "value": "1.08"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6295,
       "length": 4,
       "value": "1.05"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6313,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6328,
       "length": 4,
       "value": "1.05"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6488,
       "length": 4,
       "value": "0.92"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6506,
       "length": 4,
       "value": "0.08"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6522,
       "length": 4,
       "value": "0.90"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6557,
       "length": 4,
       "value": "1.02"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6566,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6574,
       "length": 4,
       "value": "0.99"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 6750,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6756,
       "length": 4,
       "value": "0.06"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6800,
       "length": 4,
       "value": "0.25"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6809,
       "length": 4,
       "value": "0.22"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6853,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6861,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6904,
       "length": 4,
       "value": "0.75"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6913,
       "length": 4,
       "value": "0.78"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 6957,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 6963,
       "length": 4,
       "value": "0.96"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7015,
       "length": 4,
       "value": "0.92"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7033,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7048,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7082,
       "length": 4,
       "value": "1.04"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7091,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7099,
       "length": 4,
       "value": "0.96"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 7240,
       "length": 13,
       "value": "\"CISepiaTone\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7290,
       "length": 4,
       "value": "0.35"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7341,
       "length": 4,
       "value": "0.85"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7359,
       "length": 4,
       "value": "0.02"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7375,
       "length": 4,
       "value": "1.12"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7498,
       "length": 4,
       "value": "0.90"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7507,
       "length": 4,
       "value": "0.98"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7516,
       "length": 4,
       "value": "1.10"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7566,
       "length": 4,
       "value": "1.05"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7584,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7599,
       "length": 4,
       "value": "1.12"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7770,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7787,
       "length": 4,
       "value": "0.02"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7803,
       "length": 4,
       "value": "1.10"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 7903,
       "length": 13,
       "value": "\"CISepiaTone\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 7953,
       "length": 3,
       "value": "0.8"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8211,
       "length": 3,
       "value": "127"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8216,
       "length": 3,
       "value": "187"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8221,
       "length": 3,
       "value": "227"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8233,
       "length": 3,
       "value": "0.2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 8291,
       "length": 20,
       "value": "\"CIOverlayBlendMode\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 8326,
       "length": 22,
       "value": "\"inputBackgroundImage\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8399,
       "length": 4,
       "value": "1.35"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8417,
       "length": 4,
       "value": "0.05"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8433,
       "length": 3,
       "value": "1.1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8627,
       "length": 3,
       "value": "247"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8632,
       "length": 3,
       "value": "176"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8637,
       "length": 3,
       "value": "153"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8649,
       "length": 4,
       "value": "0.56"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8702,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8705,
       "length": 2,
       "value": "70"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 8709,
       "length": 3,
       "value": "150"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8721,
       "length": 3,
       "value": "0.4"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 8779,
       "length": 19,
       "value": "\"CIDarkenBlendMode\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 8813,
       "length": 22,
       "value": "\"inputBackgroundImage\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 8871,
       "length": 13,
       "value": "\"CISepiaTone\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8921,
       "length": 3,
       "value": "0.2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8972,
       "length": 3,
       "value": "1.2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 8989,
       "length": 4,
       "value": "0.05"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9005,
       "length": 3,
       "value": "1.1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 9042,
       "length": 20,
       "value": "\"CILightenBlendMode\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 9077,
       "length": 22,
       "value": "\"inputBackgroundImage\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 9294,
       "length": 3,
       "value": "243"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 9299,
       "length": 3,
       "value": "106"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 9304,
       "length": 3,
       "value": "188"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9316,
       "length": 3,
       "value": "0.1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9389,
       "length": 3,
       "value": "1.3"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9406,
       "length": 3,
       "value": "0.1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9421,
       "length": 4,
       "value": "1.05"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 9455,
       "length": 13,
       "value": "\"CIHueAdjust\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9501,
       "length": 3,
       "value": "0.3"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 9548,
       "length": 19,
       "value": "\"CIScreenBlendMode\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "StringLiteral",
       "offset": 9582,
       "length": 22,
       "value": "\"inputBackgroundImage\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 9681,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 9687,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9726,
       "length": 4,
       "value": "0.25"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9735,
       "length": 4,
       "value": "0.20"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9777,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9785,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9826,
       "length": 4,
       "value": "0.75"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "FloatLiteral",
       "offset": 9835,
       "length": 4,
       "value": "0.80"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 9877,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/C100FilterCatalog.swift",
       "kind": "IntegerLiteral",
       "offset": 9883,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMEditorSlider.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMEditorSlider.swift",
       "kind": "IntegerLiteral",
       "offset": 876,
       "length": 2,
       "value": "44"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMEditorSlider.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMEditorSlider.swift",
       "kind": "IntegerLiteral",
       "offset": 958,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMEditorSlider.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMEditorSlider.swift",
       "kind": "IntegerLiteral",
       "offset": 1103,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
       "kind": "Dictionary",
       "offset": 878,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
       "kind": "Dictionary",
       "offset": 1130,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 1175,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Loader\/IMImageLoader.swift",
       "kind": "Dictionary",
       "offset": 1703,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 503,
       "length": 6,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 511,
       "length": 4,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 813,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMImageRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 1185,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMLivePreviewRenderer.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMLivePreviewRenderer.swift",
       "kind": "BooleanLiteral",
       "offset": 663,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 3326,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 3419,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 3469,
       "length": 12,
       "value": "\"IMMediaKit\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 3496,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 3590,
       "length": 7,
       "value": "\"Media\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 3612,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 3670,
       "length": 7,
       "value": "\"Cover\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 3692,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 3752,
       "length": 12,
       "value": "\"index.json\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 3829,
       "length": 18,
       "value": "\"IMMediaKit\/Thumb\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 3862,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 3924,
       "length": 11,
       "value": "\"MediaData\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 3950,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 3991,
       "length": 2,
       "value": "64"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 3996,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4003,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4043,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4049,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4056,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4102,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4346,
       "length": 2,
       "value": "64"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4351,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4358,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4406,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4412,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4419,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4476,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaEventBus.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaEventBus.swift",
       "kind": "StringLiteral",
       "offset": 534,
       "length": 22,
       "value": "\"IMMediaKit.didChange\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaEventBus.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaEventBus.swift",
       "kind": "Dictionary",
       "offset": 719,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
       "kind": "BooleanLiteral",
       "offset": 1558,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
       "kind": "BooleanLiteral",
       "offset": 1736,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
       "kind": "BooleanLiteral",
       "offset": 7385,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMMediaImporter.swift",
       "kind": "BooleanLiteral",
       "offset": 7539,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaLogger.swift",
       "kind": "BooleanLiteral",
       "offset": 1200,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaLogger.swift",
       "kind": "StringLiteral",
       "offset": 1245,
       "length": 21,
       "value": "\"com.inmo.IMMediaKit\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaLogger.swift",
       "kind": "StringLiteral",
       "offset": 1278,
       "length": 9,
       "value": "\"default\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaMetadataStore.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaMetadataStore.swift",
       "kind": "StringLiteral",
       "offset": 737,
       "length": 19,
       "value": "\"im.media.metadata\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaMetadataStore.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaMetadataStore.swift",
       "kind": "Dictionary",
       "offset": 830,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaMetadataStore.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaMetadataStore.swift",
       "kind": "Array",
       "offset": 900,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaQuery.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaQuery.swift",
       "kind": "IntegerLiteral",
       "offset": 1103,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaQuery.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaQuery.swift",
       "kind": "IntegerLiteral",
       "offset": 1135,
       "length": 2,
       "value": "50"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaQueue.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaQueue.swift",
       "kind": "StringLiteral",
       "offset": 237,
       "length": 23,
       "value": "\"im.media.metadata.bus\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaQueue.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaQueue.swift",
       "kind": "StringLiteral",
       "offset": 369,
       "length": 16,
       "value": "\"im.media.cache\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaQueue.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Internal\/IMMediaQueue.swift",
       "kind": "StringLiteral",
       "offset": 551,
       "length": 17,
       "value": "\"im.media.decode\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 983,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 5527,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 5733,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 7890,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Public\/IMMediaSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 7957,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaStorage.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaStorage.swift",
       "kind": "StringLiteral",
       "offset": 486,
       "length": 21,
       "value": "\"im.media.storage.io\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaStorage.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Core\/IMMediaStorage.swift",
       "kind": "BooleanLiteral",
       "offset": 1038,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoAdjustViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoAdjustViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1652,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoAdjustViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoAdjustViewController.swift",
       "kind": "StringLiteral",
       "offset": 2406,
       "length": 34,
       "value": "\"com.inmo.mediakit.editing.adjust\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoCropViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoCropViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 6939,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoCropViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoCropViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 6979,
       "length": 2,
       "value": "36"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 691,
       "length": 3,
       "value": "246"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 697,
       "length": 5,
       "value": "255.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 711,
       "length": 3,
       "value": "246"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 717,
       "length": 5,
       "value": "255.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 730,
       "length": 3,
       "value": "246"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 736,
       "length": 5,
       "value": "255.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 750,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 826,
       "length": 4,
       "value": "0.13"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 839,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 917,
       "length": 4,
       "value": "0.13"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 930,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 983,
       "length": 4,
       "value": "0.62"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 996,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 1047,
       "length": 4,
       "value": "0.33"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1060,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 1115,
       "length": 3,
       "value": "0.3"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1288,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1381,
       "length": 2,
       "value": "56"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1472,
       "length": 3,
       "value": "102"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1702,
       "length": 2,
       "value": "21"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1786,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "FloatLiteral",
       "offset": 1872,
       "length": 3,
       "value": "7.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1954,
       "length": 2,
       "value": "78"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 2030,
       "length": 2,
       "value": "63"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 2122,
       "length": 2,
       "value": "17"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 2224,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 2369,
       "length": 6,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 2377,
       "length": 6,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 2385,
       "length": 4,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 2391,
       "length": 6,
       "value": "4"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "StringLiteral",
       "offset": 4166,
       "length": 19,
       "value": "\"IMMediaKitEditing\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "StringLiteral",
       "offset": 4202,
       "length": 8,
       "value": "\"bundle\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "Array",
       "offset": 5150,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "Array",
       "offset": 5192,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "StringLiteral",
       "offset": 5285,
       "length": 20,
       "value": "\"c100_filter_normal\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "Array",
       "offset": 5991,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "Dictionary",
       "offset": 6151,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoEditorViewController.swift",
       "kind": "StringLiteral",
       "offset": 29582,
       "length": 25,
       "value": "\"IMPhotoEditorFilterCell\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 943,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
       "kind": "StringLiteral",
       "offset": 1409,
       "length": 34,
       "value": "\"com.inmo.mediakit.editing.mosaic\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1675,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
       "kind": "FloatLiteral",
       "offset": 1777,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoMosaicViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1848,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3183,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3202,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3220,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3235,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3271,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3290,
       "length": 3,
       "value": "170"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3294,
       "length": 5,
       "value": "255.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3308,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3323,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3359,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3378,
       "length": 3,
       "value": "212"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3382,
       "length": 5,
       "value": "255.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3396,
       "length": 2,
       "value": "55"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3399,
       "length": 5,
       "value": "255.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3413,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3449,
       "length": 3,
       "value": "157"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3453,
       "length": 5,
       "value": "255.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3468,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3486,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3501,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "Array",
       "offset": 3786,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 4823,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 5024,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 5077,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 5213,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Editing\/IMPhotoTextViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 5226,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMVideoCoverGenerator.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMVideoCoverGenerator.swift",
       "kind": "BooleanLiteral",
       "offset": 422,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMVideoCoverGenerator.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMVideoCoverGenerator.swift",
       "kind": "FloatLiteral",
       "offset": 3225,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.bHF4K6SAiT\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMVideoCoverGenerator.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/immediakit-build-XXXX.rBuGHcknuU\/Editing\/Sources\/IMMediaKit\/Classes\/Service\/IMVideoCoverGenerator.swift",
       "kind": "FloatLiteral",
       "offset": 4248,
       "length": 3,

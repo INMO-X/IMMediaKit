@@ -3,7 +3,7 @@ use_frameworks! :linkage => :static
 
 target 'IMMediaKit_Example' do
   # pod 'IMMediaKit/Editing', :path => '../'
-  pod 'IMMediaKit/Editing', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.2'
+  pod 'IMMediaKit/Editing', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|

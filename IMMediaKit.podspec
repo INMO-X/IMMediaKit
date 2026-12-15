@@ -7,7 +7,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'IMMediaKit'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'INMO X local media management SDK (static XCFramework)'
   s.description      = <<-DESC
   INMO X 本地媒体管理 SDK 静态二进制：图片 / 视频沙盒存储、元数据、分页查询、日期分组、

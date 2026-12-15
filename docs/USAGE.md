@@ -16,9 +16,9 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static   # dynamic 也可以
 
 target 'YourApp' do
-  pod 'IMMediaKit', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.2'
+  pod 'IMMediaKit', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.5'
   # 需要图片编辑时换成这一行（不要两行同时写）：
-  # pod 'IMMediaKit/Editing', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.2'
+  # pod 'IMMediaKit/Editing', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.5'
 end
 ```
 

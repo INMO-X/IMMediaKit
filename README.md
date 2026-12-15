@@ -23,9 +23,9 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'IMMediaKit', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.2'
+  pod 'IMMediaKit', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.5'
   # 需要图片编辑时换成：
-  # pod 'IMMediaKit/Editing', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.2'
+  # pod 'IMMediaKit/Editing', :git => 'https://github.com/INMO-X/IMMediaKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|
@@ -49,7 +49,7 @@ Editing 的编辑器图标在 **`IMMediaKitEditing.bundle`**，隐私清单在 *
 
 ## 示例
 
-[Example/](Example/) 用 tag `0.1.2` 的 `IMMediaKit/Editing`：生成一张图片导入沙盒、按日期分组列出、加载缩略图，并打开图片编辑器。
+[Example/](Example/) 用 tag `0.1.5` 的 `IMMediaKit/Editing`：生成一张图片导入沙盒、按日期分组列出、加载缩略图，并打开图片编辑器。
 
 ```bash
 cd Example
